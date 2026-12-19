@@ -1,6 +1,13 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:8B5CF6&height=200&section=header&text=Naveen%20Kumar%20Pendyam&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analyst%20%7C%20ML%20Practitioner%20%7C%20Python%20Developer&descAlignY=58&descSize=18)
+# Naveen Kumar Pendyam
 
-[![Typing SVG](https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+decisions...;Building+ML+pipelines+that+ship;Pandas+%7C+scikit-learn+%7C+PyTorch+%7C+Power+BI;Open+to+Data+Analyst+%2F+ML+roles)](https://www.nkpendyam.me/)
+**Aspiring Software QA / Test Engineer** | BCA Data Science, 2026
+
+I build practice projects covering UI, API and data quality testing with Playwright, Postman, SQL and Python.
+
+### QA practice projects
+- [Checkout QA Lab](https://github.com/nkpendyam/checkout-qa-lab): Playwright UI testing
+- [API Contract QA Lab](https://github.com/nkpendyam/api-contract-qa-lab): API contract testing with Python
+- [SQL Data Quality Lab](https://github.com/nkpendyam/sql-data-quality-lab): SQLite data validation
 
 📍 Bengaluru, India &nbsp;|&nbsp; 🎓 BCA Data Science — Presidency University, CGPA 8.4/10 &nbsp;|&nbsp; 🌐 [nkpendyam.me](https://www.nkpendyam.me/) &nbsp;|&nbsp; ✉️ [contact@nkpendyam.me](mailto:contact@nkpendyam.me)
 
@@ -8,7 +15,7 @@
 
 ---
 
-### 👋 About Me
+### Data & ML background
 
 🔍 **Data Analyst & ML Practitioner** who turns messy, real-world datasets into clear, actionable insights.
 
